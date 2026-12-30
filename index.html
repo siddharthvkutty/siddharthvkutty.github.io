@@ -4,24 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Siddharth Kutty</title>
-<meta name="description" content="Siddharth Kutty, security and ML student. Network intrusion detection, adversarial NLP evaluation, LLM fine-tuning.">
-<meta name="theme-color" content="#07090c">
+<meta name="description" content="Computer science student who studies how systems fail. Projects include a self-taught chess engine, website monitoring and stress tests for language models.">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://siddharthvkutty.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://siddharthvkutty.github.io/">
 <meta property="og:title" content="Siddharth Kutty">
-<meta property="og:description" content="Security and machine learning. Network intrusion detection, adversarial NLP evaluation, LLM fine-tuning.">
+<meta property="og:description" content="Computer science student who studies how systems fail. Projects include a self-taught chess engine, website monitoring and stress tests for language models.">
 <meta property="og:image" content="https://siddharthvkutty.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Siddharth Kutty">
-<meta name="twitter:description" content="Security and machine learning. Network intrusion detection, adversarial NLP evaluation, LLM fine-tuning.">
+<meta name="twitter:description" content="Computer science student who studies how systems fail. Projects include a self-taught chess engine, website monitoring and stress tests for language models.">
 <meta name="twitter:image" content="https://siddharthvkutty.github.io/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -41,14 +41,9 @@
 <body>
 
 <a class="skip-link" href="#top">Skip to content</a>
+<canvas id="glass" aria-hidden="true"></canvas>
 
-<div class="bg-layer" aria-hidden="true">
-  <div class="bg-light l-key" data-k="0.12"></div>
-  <div class="bg-light l-fill" data-k="0.06"></div>
-  <div class="bg-vignette"></div>
-</div>
-
-<nav class="nav-pill glass" aria-label="Primary">
+<nav class="nav-pill lens" aria-label="Primary">
   <a href="#top" class="wordmark">Siddharth Kutty</a>
   <div class="nav-links">
     <span class="nav-slider" aria-hidden="true"></span>
@@ -63,213 +58,161 @@
 <main id="top" tabindex="-1">
 
   <section class="hero" id="hero">
-    <div class="hero-pin" id="pin">
-      <div class="beam" aria-hidden="true"></div>
-      <div class="hero-inner">
-        <h1 class="name" id="name" aria-label="Siddharth Kutty">
-          <span class="ln"><span>Siddharth</span></span>
-          <span class="ln"><span>Kutty</span></span>
-        </h1>
-
-        <div class="stage" id="stage">
-          <div class="orb-in">
-            <div class="orb" aria-hidden="true"></div>
-            <canvas class="globe" aria-hidden="true"></canvas>
-          </div>
+    <div class="hero-pin">
+      <h1 class="name" id="name" aria-label="Siddharth Kutty"><span>Siddharth</span><span>Kutty</span></h1>
+      <div class="hero-copy" id="heroCopy">
+        <p>I study how systems fail, from websites to language models, and build tools that find the breaking point.</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="#work">View projects</a>
+          <a class="btn btn-glass" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
         </div>
-
-        <div class="hero-copy" id="heroCopy">
-          <p class="hero-sub">I study how systems fail, from network intrusions to language models under stress, and build small tools that watch for what shouldn't be there.</p>
-          <p class="now"><span class="live" aria-hidden="true"></span>Now: fine-tuning open LLMs for code</p>
-          <div class="hero-cta">
-            <a class="btn btn-solid" href="#work">View projects</a>
-            <a class="btn btn-glass" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-          </div>
-        </div>
-
-        <p class="hero-end" id="heroEnd" aria-hidden="true">Security and machine learning.</p>
       </div>
-      <span class="cue" aria-hidden="true"></span>
+      <p class="hero-note" id="heroNote">Simulated glass under load, seen through polarising filters. Press and hold it to add more.</p>
     </div>
   </section>
 
-  <section class="section" id="work">
-    <h2 class="h-xl">Projects</h2>
-    <p class="section-sub">From fine-tuning to model evaluation to security tooling.</p>
+  <div id="work">
 
-    <div class="slabs">
-      <article class="slab glass shine" style="--i:0">
-        <div class="slab-body">
-          <h3>adas</h3>
-          <p>A zero-dependency distributed multi-agent coding framework powered by local LLMs. Four nodes turn a one-line goal into a working project: one writes the spec, one builds it, and one QA-checks it and sends it back up to three times.</p>
-          <ul class="tags"><li class="pill">Python</li><li class="pill">Ollama</li><li class="pill">Multi-agent</li></ul>
-          <a class="btn btn-glass slab-link" href="https://github.com/siddharthvkutty/adas" target="_blank" rel="noopener">View on GitHub</a>
+    <section class="eq" id="eloquent" aria-labelledby="h-eq">
+      <div class="eq-pin wrap">
+        <div class="eq-copy">
+          <h2 id="h-eq">ELOquent</h2>
+          <p>A chess engine in Rust that starts out knowing only the rules and learns from its own games. Nobody tells it what a piece is worth. After two rounds it had worked out the textbook order by itself.</p>
         </div>
-        <div class="viz viz-flow" aria-hidden="true">
-          <span class="node">Nexus · CLI</span>
-          <span class="flow-line"></span>
-          <span class="node">Architect · spec</span>
-          <span class="flow-line"></span>
-          <span class="node node-accent">Forge · code</span>
-          <span class="flow-line"></span>
-          <span class="node node-out">Sentry · QA</span>
-          <span class="viz-note">rejects back to Forge, up to 3×</span>
+        <figure class="eq-board" data-p="0.05"><img src="img/eloquent-board.webp" width="1000" height="1000" alt="Final position of a game in which generation 2 of ELOquent checkmates generation 1 on move 24"></figure>
+        <div class="eq-values">
+          <h3>What it thinks each piece is worth</h3>
+          <ul class="pieces" id="pieces">
+            <li data-v="0,2.2,2.2" style="--v:0.1982"><span>Pawn</span><i></i><b>2.2</b></li>
+            <li data-v="0,3.1,3.3" style="--v:0.2973"><span>Knight</span><i></i><b>3.3</b></li>
+            <li data-v="0,3.4,3.9" style="--v:0.3514"><span>Bishop</span><i></i><b>3.9</b></li>
+            <li data-v="0,4.7,6.1" style="--v:0.5495"><span>Rook</span><i></i><b>6.1</b></li>
+            <li data-v="0,7.1,11.1" style="--v:1.0000"><span>Queen</span><i></i><b>11.1</b></li>
+          </ul>
+          <div class="seg" role="group" aria-label="Training stage"><button type="button" aria-pressed="false">Untrained</button><button type="button" aria-pressed="false">Generation 1</button><button type="button" aria-pressed="true">Generation 2</button></div>
+          <p class="fine">Generation 2 still loses to the version I scored by hand. Beating that is the next goal.</p>
+          <a class="btn btn-glass" href="https://github.com/siddharthvkutty/eloquent" target="_blank" rel="noopener">View eloquent on GitHub</a>
         </div>
-      </article>
-
-      <article class="slab glass shine" style="--i:1">
-        <div class="slab-body">
-          <h3>qwen-python-lora</h3>
-          <p>Fine-tuning Qwen2.5-Coder-7B with LoRA and QLoRA to sharpen its Python-specific ability, adapting a general coding model into one that's noticeably better at one language.</p>
-          <ul class="tags"><li class="pill">Python</li><li class="pill">LoRA / QLoRA</li><li class="pill">Transformers</li></ul>
-          <a class="btn btn-glass slab-link" href="https://github.com/siddharthvkutty/qwen-python-lora" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <div class="viz viz-flow" aria-hidden="true">
-          <span class="node">Qwen2.5-Coder-7B</span>
-          <span class="flow-line"></span>
-          <span class="node node-accent">+ LoRA adapter</span>
-          <span class="flow-line"></span>
-          <span class="node node-out">Python-tuned</span>
-        </div>
-      </article>
-
-      <article class="slab glass shine" style="--i:2">
-        <div class="slab-body">
-          <h3>nlp-stress-test</h3>
-          <p>A stress test for three NLP models against linguistically difficult reviews: sarcasm, negation, and ambiguity, the kinds of inputs that expose where sentiment models quietly fall apart.</p>
-          <ul class="tags"><li class="pill">Python</li><li class="pill">PyTorch</li><li class="pill">Transformers</li><li class="pill">Streamlit</li></ul>
-          <a class="btn btn-glass slab-link" href="https://github.com/siddharthvkutty/nlp-stress-test" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <div class="viz viz-grid" aria-hidden="true">
-          <span></span><span>sarcasm</span><span>negation</span><span>ambiguity</span>
-          <span class="row">BERT</span><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i>
-          <span class="row">RoBERTa</span><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i>
-          <span class="row">DistilBERT</span><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i>
-        </div>
-      </article>
-
-      <article class="slab glass shine" style="--i:3">
-        <div class="slab-body">
-          <h3>log-inferer</h3>
-          <p>A small desktop tool that reads error logs and infers what's actually wrong with them using an LLM, turning a wall of stack traces into a plain-language diagnosis.</p>
-          <ul class="tags"><li class="pill">Python</li><li class="pill">Ollama</li><li class="pill">tkinter</li></ul>
-          <a class="btn btn-glass slab-link" href="https://github.com/siddharthvkutty/log-inferer" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <div class="viz viz-term" aria-hidden="true">
-          <p class="log">kernel: Out of memory: Killed process 4121</p>
-          <hr>
-          <p><span class="k">root cause</span>memory exhausted</p>
-          <p><span class="k">component</span>kernel / oom-killer</p>
-          <p><span class="k">confidence</span>high</p>
-        </div>
-      </article>
-    </div>
-
-    <h3 class="h-sub">Smaller tools</h3>
-    <div class="pebbles">
-      <article class="pebble p-wide glass shine" data-sk="40">
-        <h3>pdfX</h3>
-        <p>A desktop PDF toolkit that works offline: merge, reorder, split, watermark, compress and convert, with a visual page editor.</p>
-        <ul class="tags"><li class="pill">Python</li><li class="pill">PySide6</li><li class="pill">PDFium</li></ul>
-        <a class="pebble-link" href="https://github.com/siddharthvkutty/pdfx" target="_blank" rel="noopener">View on GitHub</a>
-      </article>
-
-      <article class="pebble p-mid glass shine" data-sk="120">
-        <h3>Network-IDS</h3>
-        <p>A Python-based network intrusion detection system.</p>
-        <ul class="tags"><li class="pill">Python</li><li class="pill">scapy</li><li class="pill">tkinter</li></ul>
-        <a class="pebble-link" href="https://github.com/siddharthvkutty/Network-IDS" target="_blank" rel="noopener">View on GitHub</a>
-      </article>
-
-      <article class="pebble p-mid glass shine" data-sk="90">
-        <h3>password-audit-tool</h3>
-        <p>CLI password strength analyzer that simulates real-world attack strategies.</p>
-        <ul class="tags"><li class="pill">Python</li><li class="pill">CLI</li></ul>
-        <a class="pebble-link" href="https://github.com/siddharthvkutty/password-audit-tool" target="_blank" rel="noopener">View on GitHub</a>
-      </article>
-
-      <article class="pebble p-mid glass shine" data-sk="160">
-        <h3>permissioned-blockchain</h3>
-        <p>A self-contained permissioned blockchain network with a Flask web GUI.</p>
-        <ul class="tags"><li class="pill">Python</li><li class="pill">Flask</li></ul>
-        <a class="pebble-link" href="https://github.com/siddharthvkutty/permissioned-blockchain" target="_blank" rel="noopener">View on GitHub</a>
-      </article>
-
-      <div class="pebble-col">
-        <article class="pebble pebble-sm glass shine" data-sk="130">
-          <h3>code-formatter</h3>
-          <p>Prettifies badly formatted code.</p>
-          <a class="pebble-link" href="https://github.com/siddharthvkutty/code-formatter" target="_blank" rel="noopener">View on GitHub</a>
-        </article>
-        <article class="pebble pebble-sm glass shine" data-sk="210">
-          <h3>jarvis-bot</h3>
-          <p>Personal Discord bot, maintained on and off.</p>
-          <a class="pebble-link" href="https://github.com/siddharthvkutty/jarvis-bot" target="_blank" rel="noopener">View on GitHub</a>
-        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="about">
-    <h2 class="h-xl">About</h2>
+    <section class="wd wrap" id="site-watchdog" aria-labelledby="h-wd">
+      <div class="wd-stage">
+        <div class="cap lens" data-p="0.1">
+          <h2 id="h-wd">Site Watchdog</h2>
+          <p>Checks your websites from a small server and tells your phone when one breaks. It also warns you before a certificate or domain expires. One Rust program, with its own dashboard.</p>
+          <a class="btn btn-glass" href="https://github.com/siddharthvkutty/site-watchdog" target="_blank" rel="noopener">View site-watchdog on GitHub</a>
+        </div>
+        <figure class="win wd-main" data-tilt><img src="img/watchdog.webp" width="1800" height="1213" loading="lazy" alt="Site Watchdog dashboard with every site as a strip on one shared timeline and outages in red"></figure>
+        <figure class="win wd-phone" data-p="0.22"><img src="img/watchdog-phone.webp" width="640" height="1278" loading="lazy" alt="The same dashboard on a phone"></figure>
+      </div>
+    </section>
 
-    <div class="manifesto">
-      <div class="beat">
-        <h3 class="beat-word">Break</h3>
-        <p>Break NLP pipelines on purpose, to see which inputs they can't handle.</p>
+    <section class="sb wrap" id="stressbench" aria-labelledby="h-sb">
+      <div class="sb-head">
+        <h2 id="h-sb">stressbench</h2>
+        <div>
+          <p>Finds the point where a local language model stops being reliable. It takes a job that is easy when small, makes it steadily bigger, and records where the model breaks.</p>
+          <a class="btn btn-glass" href="https://github.com/siddharthvkutty/stressbench" target="_blank" rel="noopener">View stressbench on GitHub</a>
+        </div>
       </div>
-      <div class="beat">
-        <h3 class="beat-word">Measure</h3>
-        <p>Put a number on the failure instead of guessing at it.</p>
+      <div class="lims" id="lims">
+        <figure class="lim">
+          <figcaption><strong>Reliable up to 4 steps</strong><span>Carry out a list of steps</span></figcaption>
+          <ul class="bars" aria-hidden="true"><li style="--v:0.95;--n:0" data-tip="1 step: 95% passed"><i></i><span>1</span></li><li style="--v:0.9;--n:1" data-tip="2 steps: 90% passed"><i></i><span>2</span></li><li style="--v:1;--n:2" data-tip="4 steps: 100% passed"><i></i><span>4</span></li><li class="out" style="--v:0.7;--n:3" data-tip="8 steps: 70% passed"><i></i><span>8</span></li><li class="out" style="--v:0.65;--n:4" data-tip="12 steps: 65% passed"><i></i><span>12</span></li><li class="out" style="--v:0.6;--n:5" data-tip="16 steps: 60% passed"><i></i><span>16</span></li><li class="out" style="--v:0.45;--n:6" data-tip="24 steps: 45% passed"><i></i><span>24</span></li></ul>
+          <p class="unit" aria-hidden="true">Steps</p>
+          <table class="sr"><caption>Carry out a list of steps: share of problems passed</caption><tr><th scope="col">Steps</th><th scope="col">Passed</th></tr><tr><th scope="row">1</th><td>95%</td></tr><tr><th scope="row">2</th><td>90%</td></tr><tr><th scope="row">4</th><td>100%</td></tr><tr><th scope="row">8</th><td>70%</td></tr><tr><th scope="row">12</th><td>65%</td></tr><tr><th scope="row">16</th><td>60%</td></tr><tr><th scope="row">24</th><td>45%</td></tr></table>
+        </figure>
+        <figure class="lim">
+          <figcaption><strong>Reliable with 1 rule</strong><span>Follow a house style</span></figcaption>
+          <ul class="bars" aria-hidden="true"><li style="--v:0.85;--n:0" data-tip="1 rule: 85% passed"><i></i><span>1</span></li><li class="out" style="--v:0.75;--n:1" data-tip="2 rules: 75% passed"><i></i><span>2</span></li><li class="out" style="--v:0.5;--n:2" data-tip="4 rules: 50% passed"><i></i><span>4</span></li><li class="out" style="--v:0.35;--n:3" data-tip="6 rules: 35% passed"><i></i><span>6</span></li><li class="out" style="--v:0.1;--n:4" data-tip="8 rules: 10% passed"><i></i><span>8</span></li><li class="out" style="--v:0;--n:5" data-tip="12 rules: 0% passed"><i></i><span>12</span></li><li class="out" style="--v:0;--n:6" data-tip="16 rules: 0% passed"><i></i><span>16</span></li></ul>
+          <p class="unit" aria-hidden="true">Rules</p>
+          <table class="sr"><caption>Follow a house style: share of problems passed</caption><tr><th scope="col">Rules</th><th scope="col">Passed</th></tr><tr><th scope="row">1</th><td>85%</td></tr><tr><th scope="row">2</th><td>75%</td></tr><tr><th scope="row">4</th><td>50%</td></tr><tr><th scope="row">6</th><td>35%</td></tr><tr><th scope="row">8</th><td>10%</td></tr><tr><th scope="row">12</th><td>0%</td></tr><tr><th scope="row">16</th><td>0%</td></tr></table>
+        </figure>
+        <figure class="lim">
+          <figcaption><strong>Reliable up to about 12,000 tokens</strong><span>Find facts in a long log</span></figcaption>
+          <ul class="bars" aria-hidden="true"><li style="--v:0.9;--n:0" data-tip="1,000 tokens: 90% passed"><i></i><span>1k</span></li><li style="--v:0.95;--n:1" data-tip="2,000 tokens: 95% passed"><i></i><span>2k</span></li><li style="--v:0.8;--n:2" data-tip="4,000 tokens: 80% passed"><i></i><span>4k</span></li><li style="--v:0.8;--n:3" data-tip="8,000 tokens: 80% passed"><i></i><span>8k</span></li><li style="--v:0.8;--n:4" data-tip="12,000 tokens: 80% passed"><i></i><span>12k</span></li><li class="out" style="--v:0.7;--n:5" data-tip="16,000 tokens: 70% passed"><i></i><span>16k</span></li></ul>
+          <p class="unit" aria-hidden="true">Tokens</p>
+          <table class="sr"><caption>Find facts in a long log: share of problems passed</caption><tr><th scope="col">Tokens</th><th scope="col">Passed</th></tr><tr><th scope="row">1,000</th><td>90%</td></tr><tr><th scope="row">2,000</th><td>95%</td></tr><tr><th scope="row">4,000</th><td>80%</td></tr><tr><th scope="row">8,000</th><td>80%</td></tr><tr><th scope="row">12,000</th><td>80%</td></tr><tr><th scope="row">16,000</th><td>70%</td></tr></table>
+        </figure>
+        <figure class="lim">
+          <figcaption><strong>Still reliable at 32 line items</strong><span>Turn an order into JSON</span></figcaption>
+          <ul class="bars" aria-hidden="true"><li style="--v:1;--n:0" data-tip="1 line item: 100% passed"><i></i><span>1</span></li><li style="--v:0.95;--n:1" data-tip="2 line items: 95% passed"><i></i><span>2</span></li><li style="--v:1;--n:2" data-tip="4 line items: 100% passed"><i></i><span>4</span></li><li style="--v:0.95;--n:3" data-tip="8 line items: 95% passed"><i></i><span>8</span></li><li style="--v:0.95;--n:4" data-tip="16 line items: 95% passed"><i></i><span>16</span></li><li style="--v:0.8;--n:5" data-tip="32 line items: 80% passed"><i></i><span>32</span></li></ul>
+          <p class="unit" aria-hidden="true">Line items</p>
+          <table class="sr"><caption>Turn an order into JSON: share of problems passed</caption><tr><th scope="col">Line items</th><th scope="col">Passed</th></tr><tr><th scope="row">1</th><td>100%</td></tr><tr><th scope="row">2</th><td>95%</td></tr><tr><th scope="row">4</th><td>100%</td></tr><tr><th scope="row">8</th><td>95%</td></tr><tr><th scope="row">16</th><td>95%</td></tr><tr><th scope="row">32</th><td>80%</td></tr></table>
+        </figure>
       </div>
-      <div class="beat">
-        <h3 class="beat-word">Build</h3>
-        <p>Build small tools that watch for what shouldn't be there.</p>
-      </div>
-    </div>
+      <p class="fine">First results, for qwen2.5:7b, with 20 problems at each size. The dashed line is the 80% pass mark. Outlined bars are past the breaking point.</p>
+    </section>
 
-    <div class="panes">
-      <div class="pane glass shine" data-pk="-0.05">
-        <h3>Security tooling</h3>
-        <p>Intrusion detection, password auditing and a permissioned blockchain, built to be usable, not just correct.</p>
+    <section class="sf wrap" id="ssh-file-manager" aria-labelledby="h-sf">
+      <div class="sf-stage">
+        <figure class="win sf-back" data-p="-0.1"><img src="img/sshfiles-hosts.webp" width="1400" height="597" loading="lazy" alt="SSH Files showing a grid of saved servers"></figure>
+        <figure class="win sf-front" data-p="0.08"><img src="img/sshfiles.webp" width="1700" height="861" loading="lazy" alt="SSH Files browsing a folder on a server while a file uploads"></figure>
+        <div class="cap lens" data-p="0.2">
+          <h2 id="h-sf">SSH Files</h2>
+          <p>A file manager for servers you reach over SSH. Pick a host from your existing config and drag files across. It refuses any server whose key it doesn't already know.</p>
+          <a class="btn btn-glass" href="https://github.com/siddharthvkutty/ssh-file-manager" target="_blank" rel="noopener">View ssh-file-manager on GitHub</a>
+        </div>
       </div>
-      <div class="pane glass shine" data-pk="0.05">
-        <h3>Model evaluation</h3>
-        <p>Finding where NLP models quietly fail: sarcasm, negation and ambiguity.</p>
-      </div>
-      <div class="pane glass shine" data-pk="-0.1">
-        <h3>LLM fine-tuning</h3>
-        <p>Adapting open coding models with LoRA and QLoRA to get better at one language.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="stack">
-    <h2 class="h-xl">Stack</h2>
-    <p class="section-sub">Languages, frameworks and the tools around them.</p>
-  <div class="marquees">
-    <div class="marquee"><div class="track">
-      <ul class="chips"><li class="pill">Python</li><li class="pill">Rust</li><li class="pill">Java</li><li class="pill">Shell</li><li class="pill">HTML / CSS / JS</li><li class="pill">Flask</li><li class="pill">PySide6</li><li class="pill">Streamlit</li><li class="pill">tkinter</li><li class="pill">matplotlib</li></ul>
-    </div></div>
-    <div class="marquee reverse"><div class="track">
-      <ul class="chips"><li class="pill">PyTorch</li><li class="pill">Transformers</li><li class="pill">scikit-learn</li><li class="pill">bitsandbytes</li><li class="pill">GPTQ</li><li class="pill">Ollama</li><li class="pill">scapy</li><li class="pill">Intrusion detection</li><li class="pill">Password auditing</li><li class="pill">Permissioned blockchain</li><li class="pill">Linux</li><li class="pill">Git</li><li class="pill">Bash</li></ul>
-    </div></div>
+    <section class="ad wrap" id="adas" aria-labelledby="h-ad">
+      <div class="ad-copy">
+        <h2 id="h-ad">ADAS</h2>
+        <p>Describe a Python project in one line. Three local models take it from there: one writes the spec, one writes the code, and one tests it and sends it back with the errors until it passes or runs out of attempts.</p>
+        <a class="btn btn-glass" href="https://github.com/siddharthvkutty/adas" target="_blank" rel="noopener">View adas on GitHub</a>
+      </div>
+      <figure class="win ad-win" data-tilt><img src="img/adas.webp" width="1700" height="1122" loading="lazy" alt="ADAS dashboard showing a build approved on its second attempt"></figure>
+    </section>
+
+    <section class="more wrap" aria-labelledby="h-more">
+      <h2 id="h-more">More projects</h2>
+      <ul>
+      <li><a href="https://github.com/siddharthvkutty/qwen-python-lora" target="_blank" rel="noopener"><strong>qwen-python-lora</strong><span>Fine-tunes Qwen2.5-Coder-7B with LoRA and QLoRA to make it better at Python.</span><em>Transformers</em></a></li>
+      <li><a href="https://github.com/siddharthvkutty/nlp-stress-test" target="_blank" rel="noopener"><strong>nlp-stress-test</strong><span>Tests three sentiment models on sarcasm, negation and ambiguity.</span><em>PyTorch</em></a></li>
+      <li><a href="https://github.com/siddharthvkutty/log-inferer" target="_blank" rel="noopener"><strong>log-inferer</strong><span>Reads an error log and explains the likely cause in plain language.</span><em>Ollama</em></a></li>
+      <li><a href="https://github.com/siddharthvkutty/pdfx" target="_blank" rel="noopener"><strong>pdfx</strong><span>A desktop PDF toolkit that works offline: merge, split, reorder, compress and convert.</span><em>PySide6</em></a></li>
+      <li><a href="https://github.com/siddharthvkutty/password-audit-tool" target="_blank" rel="noopener"><strong>password-audit-tool</strong><span>Rates a password by simulating the ways an attacker would guess it.</span><em>Command line</em></a></li>
+      <li><a href="https://github.com/siddharthvkutty/permissioned-blockchain" target="_blank" rel="noopener"><strong>permissioned-blockchain</strong><span>A small private blockchain network with a wallet and mining page in the browser.</span><em>Flask</em></a></li>
+      </ul>
+    </section>
   </div>
+
+  <section class="about wrap" id="about" aria-labelledby="h-about">
+    <h2 id="h-about" class="sr">About</h2>
+    <img class="portrait" src="img/portrait.webp" width="1014" height="1081" data-p="-0.06" alt="Portrait of Siddharth Kutty">
+    <dl class="beats">
+      <div><dt data-w>Break</dt><dd>Push it on purpose, to see which inputs it can't handle.</dd></div>
+      <div><dt data-w>Measure</dt><dd>Put a number on the failure instead of guessing at it.</dd></div>
+      <div><dt data-w>Build</dt><dd>Make the small tool that would have caught it.</dd></div>
+    </dl>
   </section>
 
-  <section class="section contact" id="contact">
-    <h2 class="h-xl">Contact</h2>
-    <p class="section-sub">Email is the best way to reach me.</p>
-    <a class="mega" href="mailto:siddharthvkutty@gmail.com">siddharthvkutty@gmail.com</a>
-    <div class="contact-row">
-      <a class="btn btn-glass" href="https://github.com/siddharthvkutty" target="_blank" rel="noopener">github.com/siddharthvkutty</a>
-      <a class="btn btn-glass" href="https://www.linkedin.com/in/siddharth-kutty-86a647397/" target="_blank" rel="noopener">linkedin.com/in/siddharth-kutty</a>
+  <section class="stack wrap" id="stack" aria-labelledby="h-stack">
+    <div class="slab lens">
+      <h2 id="h-stack">Stack</h2>
+      <dl>
+        <div><dt>Languages</dt><dd>Python, Rust, Java, JavaScript, Shell, HTML and CSS</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, Transformers, scikit-learn, bitsandbytes, GPTQ, Ollama</dd></div>
+        <div><dt>Apps and interfaces</dt><dd>PySide6, tkinter, Flask, Streamlit, matplotlib</dd></div>
+        <div><dt>Systems and security</dt><dd>Linux, Git, SQLite, paramiko, scapy</dd></div>
+      </dl>
     </div>
+  </section>
+
+  <section class="contact wrap" id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Email is the best way to reach me.</h2>
+    <a class="mail" href="mailto:siddharthvkutty@gmail.com">siddharthvkutty<wbr>@gmail.com</a>
+    <div class="btn-row">
+      <a class="btn btn-glass" href="https://github.com/siddharthvkutty" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-glass" href="https://www.linkedin.com/in/siddharth-kutty-86a647397/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-glass" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+    <footer class="lens">&copy; <span id="year">2026</span> Siddharth Kutty</footer>
   </section>
 
 </main>
-
-<footer>&copy; <span id="year"></span> Siddharth Kutty</footer>
 
 <script src="script.js"></script>
 </body>
